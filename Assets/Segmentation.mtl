@@ -1,0 +1,23 @@
+# wavefront mtl file written by the visualization toolkit
+
+newmtl mtl1
+Ka 0.16732 0.227451 0.16732
+Kd 0.16732 0.227451 0.16732
+Ks 0.16732 0.227451 0.16732
+Ns 3
+Tr 1 illum 3
+
+newmtl mtl4567
+Ka 0.315033 0.279739 0.189542
+Kd 0.315033 0.279739 0.189542
+Ks 0.315033 0.279739 0.189542
+Ns 3
+Tr 1 illum 3
+
+newmtl mtl9039
+Ka 0.0666667 0.16732 0.266667
+Kd 0.0666667 0.16732 0.266667
+Ks 0.0666667 0.16732 0.266667
+Ns 3
+Tr 1 illum 3
+
